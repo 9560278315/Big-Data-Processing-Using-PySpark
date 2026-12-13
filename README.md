@@ -16,3 +16,10 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f4d4d099-1037-4a68-9ba3-a662f445add4" />
 <img width="1903" height="1080" alt="image" src="https://github.com/user-attachments/assets/7975f05f-da51-4033-aac8-3086ef7a7711" />
 <img width="1913" height="1076" alt="image" src="https://github.com/user-attachments/assets/436becb8-0986-48ab-90b3-747959d4ecf6" />
+
+
+dry run
+<img width="1902" height="1080" alt="image" src="https://github.com/user-attachments/assets/8c396183-4298-4c66-af0f-df8102df457d" />
+giraf
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c069b60f-757d-47bc-ba1f-0a51bc055b62" />
+
