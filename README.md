@@ -23,3 +23,21 @@ dry run
 giraf
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c069b60f-757d-47bc-ba1f-0a51bc055b62" />
 
+SCD TYPE-2
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/04b3acdf-3a47-48af-a67c-c732e33d8ea8" />
+DRY RUN
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1fcf2bb6-df29-4ab8-9909-cbadc4d16cc8" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3095618d-0090-4ec7-a528-4d4faaf56b1e" />
+FULL RUN PIPLINE FOR DIMUSER
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/154aa48c-9ecf-4347-ac2e-c7f5b9796e96" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4837711b-39fc-4bba-9b90-9931414c4d98" />
+<img width="1914" height="1080" alt="image" src="https://github.com/user-attachments/assets/dba305eb-d11a-4101-925a-9f1c6cc02729" />
+
+
+Expectation-Manage data quality check
+
+dp.expect
+dp.expect_or_drop
+dp.expect_or_fail
+
+<img width="1119" height="475" alt="image" src="https://github.com/user-attachments/assets/4290eb3d-b844-4f9f-8100-381c23ad980b" />
